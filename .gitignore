@@ -1,0 +1,15 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Excel temporary and lock files
+~$*.xlsm
+~$*.xlsx
+
+# Private working copies and exports
+private/
+exports/
+
+# Editor settings
+.vscode/
+.idea/
