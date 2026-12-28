@@ -106,11 +106,15 @@ student-financial-term-planner/
 ├── README.md
 ├── deliverables/
 │   └── student-financial-term-planner-report.pdf
+├── docs/
+│   └── verification-matrix.md
 └── workbook/
     └── student-financial-term-planner.xlsm
 ```
 
 Open the `.xlsm` file in desktop Excel to use the VBA entry button. The PDF is the written Deliverable 3 report, including the design rationale, prototype testing, impact discussion, ethics, sustainability trade-offs, and future improvements.
+
+The [verification matrix](docs/verification-matrix.md) separates implemented requirements from checks that still need to be run.
 
 ## Responsible use
 
